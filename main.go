@@ -1715,7 +1715,7 @@ func main() {
 		}
 		mvArgs, err := checkArtist(os.Args[0], token, "music-videos")
 		if err != nil {
-			fmt.Println("Failed to get artist music-videos.")
+			fmt.Println("Warning: Failed to get artist music-videos, continuing with albums only.")
 		}
 		os.Args = append(albumArgs, mvArgs...)
 	}
